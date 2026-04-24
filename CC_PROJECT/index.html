@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Log Merger & Compression</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Log Merger & Compression</h1>
+  <p class="subtitle">
+    Upload 2+ sorted log files — optimal merge pattern + Huffman coding, with cost savings report.
+  </p>
+
+  <div class="card">
+    <div class="drop-zone" id="dropZone">
+      <div class="icon">📁</div>
+      <h3>Drop log files here</h3>
+      <p>or click to browse — need at least 2</p>
+      <input type="file" id="fileInput" multiple hidden>
+    </div>
+
+    <button id="analyzeBtn" disabled>Analyze 0 files</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
